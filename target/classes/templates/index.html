@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>App Fútbol</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body { background-color: #f0f2f5; }
+        .card { border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); }
+        .card-header { background: linear-gradient(135deg, #1a472a, #2d6a4f); border-radius: 16px 16px 0 0; }
+        .hero { background: linear-gradient(135deg, #1a472a, #2d6a4f); color: white; padding: 60px 0; margin-bottom: 40px; }
+    </style>
+</head>
+<body>
+
+<div class="hero text-center">
+    <h1><i class="bi bi-trophy-fill me-2"></i>App de Fútbol</h1>
+    <p class="lead">Gestión de clubes, jugadores, entrenadores y competiciones</p>
+</div>
+
+<div class="container">
+    <div class="row g-4 justify-content-center">
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-header text-white py-3">
+                    <h5 class="mb-0"><i class="bi bi-person-badge me-2"></i>Entrenadores</h5>
+                </div>
+                <div class="card-body text-center">
+                    <p class="text-muted">Gestiona los entrenadores del sistema</p>
+                    <a th:href="@{/entrenadores}" class="btn btn-success w-100">Ver Entrenadores</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-header text-white py-3">
+                    <h5 class="mb-0"><i class="bi bi-building me-2"></i>Asociaciones</h5>
+                </div>
+                <div class="card-body text-center">
+                    <p class="text-muted">Gestiona las asociaciones deportivas</p>
+                    <a th:href="@{/asociaciones}" class="btn btn-success w-100">Ver Asociaciones</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-header text-white py-3">
+                    <h5 class="mb-0"><i class="bi bi-trophy me-2"></i>Competiciones</h5>
+                </div>
+                <div class="card-body text-center">
+                    <p class="text-muted">Gestiona las competiciones activas</p>
+                    <a th:href="@{/competiciones}" class="btn btn-success w-100">Ver Competiciones</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-header text-white py-3">
+                    <h5 class="mb-0"><i class="bi bi-shield me-2"></i>Clubes</h5>
+                </div>
+                <div class="card-body text-center">
+                    <p class="text-muted">Gestiona los clubes y sus relaciones</p>
+                    <a th:href="@{/clubes}" class="btn btn-success w-100">Ver Clubes</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-header text-white py-3">
+                    <h5 class="mb-0"><i class="bi bi-people me-2"></i>Jugadores</h5>
+                </div>
+                <div class="card-body text-center">
+                    <p class="text-muted">Gestiona los jugadores y sus clubes</p>
+                    <a th:href="@{/jugadores}" class="btn btn-success w-100">Ver Jugadores</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>

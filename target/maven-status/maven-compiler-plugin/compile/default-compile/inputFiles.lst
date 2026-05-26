@@ -1,0 +1,17 @@
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\controller\AsociacionController.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\controller\ClubController.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\controller\CompeticionController.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\controller\EntrenadorController.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\controller\HomeController.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\controller\JugadorController.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\FutbolApplication.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\model\Asociacion.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\model\Club.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\model\Competicion.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\model\Entrenador.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\model\Jugador.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\repository\AsociacionRepository.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\repository\ClubRepository.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\repository\CompeticionRepository.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\repository\EntrenadorRepository.java
+C:\TRABAJOS SPRING 2026\futbol\src\main\java\com\futbol\app\repository\JugadorRepository.java
